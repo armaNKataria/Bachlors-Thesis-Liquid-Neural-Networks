@@ -3,19 +3,19 @@
 # Bachelor’s Thesis — Liquid Neural Networks for Time Series Forecasting
 This thesis investigates the performance of Liquid Neural Networks (LNNs) compared to traditional Recurrent Neural Network (RNN) architectures — including Vanilla RNN, LSTM, GRU, Phased LSTM, and IndRNN — across diverse time-series forecasting tasks.
 
-The research evaluates:
-performance across domains
-effects of dataset size
-influence of loss functions
-classification vs. regression tasks
-comparison between LNNs and classical RNNs
+The research evaluates://
+-performance across domains//
+-effects of dataset size//
+-influence of loss functions//
+-classification vs. regression tasks//
+-comparison between LNNs and classical RNNs//
 
-Experiments are conducted on four datasets:
-Ozone
-Gesture
-Occupancy
-Power
-Traffic
+Experiments are conducted on four datasets://
+-Ozone//
+-Gesture//
+-Occupancy//
+-Power//
+-Traffic//
 
 All experiments follow established methodologies to ensure robust comparisons.
 ----------------------------------------------------------------------------------------------------------------------------------------
